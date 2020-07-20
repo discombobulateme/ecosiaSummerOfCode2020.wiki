@@ -1,4 +1,4 @@
-***This wiki intends to work both as a logbook and as a project documentation. **
+**This wiki intends to work both as a logbook and as a project documentation. **
 
 20/7/2020
 Taciana's webapp diagram
