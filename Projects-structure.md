@@ -27,7 +27,13 @@ This is a website that aims to tell the history of Brazilian Base Jump through t
 * Design to be as light as possible to be accessible with mobile data
 * Registered and verified users only can access base spots
 * Great user experience
-* Connect: athletes histories with date and space in the map, generating a history book in a timeline and within the space
+* Connect: athletes histories with date and space in the map, generating a history book in a timeline and within the space. It is also a tribute for the ones that have already gone, as the main sports lema says: gone but never forgoten.
+
+**Project image**
+This is a visualisation image abut how may the main webpage look like
+![Main webpage background](https://64.media.tumblr.com/cec25cdaba87bf501ab658a77803f956/7c2bb08444e6a4bd-0f/s1280x1920/3b196f533a54852a62027244da7416d2b71394a1.png)
+
+UpWorld and DownWorld represents the histories of active athletes and the ones who have already passed away or become history.
 
 ### References
 [Base Spot](https://base-spot.com/locations) is an informative website where athletes can edit their profiles and "objects", the places where they can jump out from. Important features include emergency contacts and detailed information about how to jump out the object.
