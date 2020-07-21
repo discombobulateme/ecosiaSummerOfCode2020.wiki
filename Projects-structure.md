@@ -34,6 +34,7 @@ This is a visualisation image abut how may the main webpage look like
 ![Main webpage background](https://64.media.tumblr.com/cec25cdaba87bf501ab658a77803f956/7c2bb08444e6a4bd-0f/s1280x1920/3b196f533a54852a62027244da7416d2b71394a1.png)
 
 UpWorld and DownWorld represents the histories of active athletes and the ones who have already passed away or become history.
+This is where the documentary begin. Histories can be navigated through the "objects": Building | Antenna | Span | or Earth. 
 
 ### References
 [Base Spot](https://base-spot.com/locations) is an informative website where athletes can edit their profiles and "objects", the places where they can jump out from. Important features include emergency contacts and detailed information about how to jump out the object.
