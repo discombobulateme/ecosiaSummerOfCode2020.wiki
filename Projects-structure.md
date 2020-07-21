@@ -22,12 +22,18 @@ Taciana's webapp diagram
 This is a website that aims to tell the history of Brazilian Base Jump through the athlete's personal histories and through the places they jump. It is an opensource web documentary and an interactive web application where users add their own histories into the documentary.
 
 ### Features 
+Principes
+* The software should be extendable, modular and maintainable
+* Is intended to have performance and low fault tolerance, scalability and reliability
+* Use SOLID principles: Single Responsibility, Open Closed, Liskov substitution, Interface Segregation and Dependency Inversion
 * WACG AAA accessibility standard
+
+Details
 * Design as mobile first
 * Design to be as light as possible to be accessible with mobile data
 * Registered and verified users only can access base spots
 * Great user experience
-* Connect: athletes histories with date and space in the map, generating a history book in a timeline and within the space. It is also a tribute for the ones that have already gone, as the main sports lema says: gone but never forgoten.
+* Connect: athletes histories with date and space in the map, generating a history book in a timeline and within the space. It is also a tribute for the ones that have already gone, as the main sports lema says: gone but never forgotten
 
 **Project image**
 This is a visualisation image abut how may the main webpage look like
