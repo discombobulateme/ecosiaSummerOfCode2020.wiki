@@ -57,3 +57,12 @@ Athlete details
 
 Airbnb map is a visualisation on how to connect user with map
 ![airbnb map](https://64.media.tumblr.com/df2f682d783b84341271f157a7330eae/12b021444084660c-98/s1280x1920/b16661d78d4fe29969438620330d593f21308139.png) 
+
+### Breaking down the projects in feasible parts
+Notes on mentorships: 
+* start with a closed narrative to keep it tight and controllable with less variants
+* start creating a page with the jumps listed, keep the data in a json for now 
+* to deal with a database in a second moment 
+* to create a detailed view of the jump that opens when you click on a althelete
+* connect a map api to display where that jump is so you would need geo coordinates and you could click from the detail view to the map view with the one location shown
+* create a map page that shows multiple jump sites on a map and you click one to show a detail view (like airbnb example)
