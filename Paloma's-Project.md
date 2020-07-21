@@ -30,7 +30,8 @@ This is where the documentary begin. Histories can be navigated through the "obj
 
 ## References
 WebDocumentary: [Journey To The End Of Coal](http://www.honkytonk.fr/index.php/webdoc/)
-![](https://va.media.tumblr.com/tumblr_qdtdra2g4X1qmpbem.mp4)
+
+<img alt="Journey To The End Of Coal" src="webdoc.mov">
 
 [Base Spot](https://base-spot.com/locations) is an informative website where athletes can edit their profiles and "objects", the places where they can jump out from. Important features include emergency contacts and detailed information about how to jump out the object.
 
