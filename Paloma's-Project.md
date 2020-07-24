@@ -18,8 +18,13 @@ Details
 * Connect: athletes histories with date and space in the map, generating a history book in a timeline and within the space. It is also a tribute for the ones that have already gone, as the main sports lema says: gone but never forgotten
 
 **Project image**
-This is a visualisation image abut how may the main webpage look like
+
+This is a home page sketch. 
 ![Main webpage background](https://64.media.tumblr.com/cec25cdaba87bf501ab658a77803f956/7c2bb08444e6a4bd-0f/s1280x1920/3b196f533a54852a62027244da7416d2b71394a1.png)
+
+### Navigating through histories
+A user can navigate the history through: a registered user personal history, a date, a place or a jump type (Building Antenna Span Earth). 
+![Navigation possibilities](https://64.media.tumblr.com/73cb18a8e86af77cbf813bc6a95fb863/900c1224c7f1e521-65/s2048x3072/eada7a641557459595153f4c1295355deab2feb7.jpg)
 
 UpWorld and DownWorld represents the histories of active athletes and the ones who have already passed away or become history.
 This is where the documentary begin. Histories can be navigated through the "objects": Building | Antenna | Span | or Earth. 
