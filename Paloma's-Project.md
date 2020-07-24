@@ -37,10 +37,12 @@ This is where the documentary begin. Histories can be navigated through the "obj
 ![DataBase Table Diagram](https://64.media.tumblr.com/1d3a86a70b3ebb5dea45c388df1869f3/a1bbb87928a20eb0-86/s1280x1920/67d08cb2468721eb9ba985cc4ba051547d1d97ec.png)
 
 ### User case flow
-|   |   |
+
+Function: Register User
+| In  |  - |
 |:-:|:-:|
-|   |   |
-|   |   |
+| Flow  | Table: User . User must register with: a name, email, password, year when started in the sport, instructor's name, how many jump  |
+|  Out | a new user is created |
 
 ### Technologies
 ![technologies to be used in the project](https://bezkoder.com/wp-content/uploads/2020/02/vue-node-express-mongodb-crud-mean-stack-architecture.png)
