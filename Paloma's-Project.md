@@ -31,10 +31,10 @@ This is where the documentary begin. Histories can be navigated through the "obj
 
 ## Software architecture diagram
 **[User Case diagram flow](https://app.diagrams.net/#G1Zl54TVl8CAk68ZQ5VLR2zgkxFG_Xwqzv)**
-![User case diagram flow](https://64.media.tumblr.com/415f08936b2c68106eeab744712d3c47/08da108d921dfbad-fe/s1280x1920/8f0e0cfac20e00e05ba599796eb7659101395cc7.png)
+![User case diagram flow](https://64.media.tumblr.com/b82f02ccbaed8647453f09051a05dbbb/8b41766a84f41c0a-ad/s1280x1920/7b87c54e820305e16a0e239884543bd68cf4c69c.png)
 
 **Database tables**
-![DataBase Table Diagram](https://64.media.tumblr.com/0ee8116652e86bd1ba0af4f53559864e/935cbfa6873f66e8-a2/s1280x1920/1d1ee7378568582fa3634be4ae300333742c9550.png)
+![DataBase Table Diagram](https://64.media.tumblr.com/1d3a86a70b3ebb5dea45c388df1869f3/a1bbb87928a20eb0-86/s1280x1920/67d08cb2468721eb9ba985cc4ba051547d1d97ec.png)
 
 ### Technologies
 ![technologies to be used in the project](https://bezkoder.com/wp-content/uploads/2020/02/vue-node-express-mongodb-crud-mean-stack-architecture.png)
