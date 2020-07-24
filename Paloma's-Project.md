@@ -44,6 +44,12 @@ Function: Register User
 | Flow  | Table: User . User must register with: a name, email, password, year when started in the sport, instructor's name, how many jump  |
 |  Out | a new user is created |
 
+Function: Edit History
+| In  |  User must be logged in |
+|:-:|:-:|
+| Flow  | Table: History (in connection with: User, Date, Local and JumpType) . User must insert a date, a place/ local, a jump type and a description. Optionally user can insert pictures and movies  |
+|  Out | a new history is created |
+
 ### Technologies
 ![technologies to be used in the project](https://bezkoder.com/wp-content/uploads/2020/02/vue-node-express-mongodb-crud-mean-stack-architecture.png)
 
