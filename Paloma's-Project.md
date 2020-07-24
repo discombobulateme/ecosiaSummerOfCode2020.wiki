@@ -25,6 +25,8 @@ UpWorld and DownWorld represents the histories of active athletes and the ones w
 This is where the documentary begin. Histories can be navigated through the "objects": Building | Antenna | Span | or Earth. 
 
 ## Software architecture diagram
+![DataBase Table Diagram](https://64.media.tumblr.com/0ee8116652e86bd1ba0af4f53559864e/935cbfa6873f66e8-a2/s1280x1920/1d1ee7378568582fa3634be4ae300333742c9550.png)
+
 ### Technologies
 ![technologies to be used in the project](https://bezkoder.com/wp-content/uploads/2020/02/vue-node-express-mongodb-crud-mean-stack-architecture.png)
 
